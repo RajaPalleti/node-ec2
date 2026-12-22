@@ -9,6 +9,11 @@ const users = [
         id: 2,
         name: 'palleti',
         email: 'palleti@test.com'
+    },
+    {
+        id: 3,
+        name: 'hari',
+        email: 'hari@test.com'
     }
 ]
 const server = http.createServer((req, res) =>{
